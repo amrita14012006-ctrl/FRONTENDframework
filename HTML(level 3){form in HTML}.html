@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form in HTML</title>
+</head>
+<body>
+    <form action="/action">
+        Username
+        <input type="text" placeholder="username"/>
+        <br>
+        password
+        <input type="password" placeholder="Password"/>
+        <br>
+        number
+        <input type="number"/>
+        <br>
+        Time
+        <input type="time"/>
+        <br>
+        Color
+        <input type="color"/>
+
+    </form>
+
+    <form action="/action">
+        <label>
+            Username
+            <input type="username" placeholder="enter username"
+        </label>
+
+    </form>
+    <form action="/action">
+        <div>
+            <label for="username">Username:</label>
+            <input type="username" placeholder="enter username" id="username"
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" placeholder="password" id="password"
+        </div>
+        <div>
+            <level for="age">Age:</level>
+            <input type="number" placeholder="enter your age" id="age">
+        </div>
+        <button>Submit</button>
+        <button type="submit"> submit</button>
+        <button type="button">button</button>
+        <button type="rest">reset</button>
+    </form>
+    <hr>
+    <form action="/server">
+        <div>
+            <lebel for="class">Class:</lebel>
+        <input type="text" placeholder="enter your class" id="class" name="query"
+        </div>
+        <button>submit</button>
+    </form>
+    <hr>
+    
+    
+    <form action="https://www.youtube.com/results?search_query=argit+sing+song">
+        <input type="text" placeholder="search in youtube" name="search_query" />
+        <button>search</button>
+        <div>
+            <input type="checkbox" id="age" name="age"/>
+            <label for="age">I am 18+</label>
+        </div>
+        <div>
+            <input type="radio" name="fruit" id="apple"
+            <label for="apple">apple</label>
+            <input type="radio" name="fruit" id="mango"
+            <label for="mango">mango</label>
+            <input type="radio" name="fruit" id="banana"
+            <label for="banana">banana</label>  
+        </div>
+        <div>
+            choose your profestion:
+            <select name="profession" id="proffestion">
+                <option>select your option</option>
+                <option value="stu">student</option>
+                <option value="dev">Devloper</option>
+
+            </select>
+        </div>
+        <div>
+            <label for="volume">Select your volume:</label>
+            <input type="range" id="vol" name="volume" min="0" max="100" step="10"/>
+        </div>
+        <div>
+            <label for="feedback">Please give you  valuable feedback </label>
+            <textarea>
+                id="feedback" name="feedback" placeholder="write yor feedback"
+            </textarea>
+        </div>
+        <button>submit</button>
+    </form>
+</body>
+</html>
