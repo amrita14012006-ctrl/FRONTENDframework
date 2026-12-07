@@ -1,0 +1,117 @@
+/* important:-that can not be change in any seatuation. */
+
+h3{
+    background-color: azure !important;
+
+}
+
+*{
+    font-family:'Courier New', Courier, monospace;
+}
+h1,
+h3{
+    color:#b92b27;
+
+}
+#login {
+    background-color: white;
+
+}
+#signup {
+background-color: #b92b27;
+color: white;
+}
+
+.upvote {
+    background-color: green;
+    color:antiquewhite;
+}
+/* descendant selector */
+
+p a{
+    color: yellow;
+    background-color: blueviolet;
+
+}
+
+.post a{
+    color: aquamarine;
+    background-color: blueviolet;
+}
+
+nav ul li {
+    color: chartreuse;
+}
+
+p+h3{
+    text-decoration: underline;
+}
+
+.upvote + button{
+    background-color: cyan;
+    color: darkblue;
+}
+
+/* child combination */
+div > input{
+    background-color: burlywood;
+    color: #b92b27;
+}
+
+/* attribute selector */
+input[type=text]{
+    color: green;
+
+}
+ input[type=password]{
+    color: red;
+}
+
+input[text]{
+    background-color: white;
+}
+
+/* pesudo class */
+button:hover{
+    background-color: black;
+    color: white;
+}
+
+h3:hover{
+    text-decoration: line-through;
+}
+
+button:active {
+    background-color: hotpink;
+    color: black;
+}
+
+/* pesudo class(active) */
+input[type="red"]:checked + label {
+    color: red;
+    font-weight: bold;
+}
+
+/* pseudo element */
+h1::first-letter{
+    color: green;
+}
+
+p::first-line{
+    color:blue;
+}
+
+p::selection{
+    background-color: yellow;
+}
+
+/* css(cascading style sheet) */
+
+h3{
+    background-color: yellow;
+}
+
+h3{
+    background-color: blue;
+}
+
