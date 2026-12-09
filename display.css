@@ -1,0 +1,85 @@
+span{
+    background-color: green;
+    border: 2px solid black;
+    height: 100px;
+    width: 200px;
+    /* upper two line donot work on brouser */
+    padding: 50px;
+    margin:20px;
+   /* margin and padding wrok on only left and right side. */
+
+
+}
+
+h1{
+    border: 2px solid black;
+    width: 50%;
+}
+
+/* #outer{
+    height: 400px;
+    width:400px;
+    background-color: pink;
+
+}
+
+#inner{
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+} */
+
+#outer {
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    background-color: pink;
+    font-size: 10px;
+
+}
+
+#inner {
+    height: 100px;
+    width: 100px;
+    background-color: cornflowerblue;
+    font-size: 3em;
+    padding: 1em;
+}
+
+button{
+    font: size 50px;
+    border-radius: 15px;
+    border:5px solid green;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+
+section{
+    font-size: 15px;
+}
+
+/* div {
+    font-size: 2em;
+    font-size: 0.5em;
+} */
+
+
+/* div{
+    height: 150px;
+    width: 300px;
+    background-color: grey;
+    border: 5px dotted black;
+    margin-top: 20px;
+    margin-right: 1em;
+    margin-bottom: 40px;
+    margin-left: 2em;
+    padding: 1em;
+} */
+
+.main{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    /* border-radius: 50%; */
+    margin: 100px;
+}
