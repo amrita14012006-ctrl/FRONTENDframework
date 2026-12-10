@@ -1,0 +1,99 @@
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: #4dff00ff;
+}
+
+#opacity{
+    background-color: #ffa511;
+    opacity: 0.5;
+} */
+
+/* div{
+    height: 100px;
+    width: 100px;
+    background-color: cornflowerblue;
+    transition-duration: 2s;
+    transition-delay: 1s;
+    margin: 0 auto;
+    margin-top: 10px;
+   transition: margin-top 2s ease-in 0.2;
+} */
+/* div:hover{
+    background-color: black;
+    transition:margin-top
+    border-radius:50%;
+} */
+
+/* div:hover{
+    margin-top: 400px;
+    /* background: c 0l 0rem;padding-block-end ; */
+    /* background-color: pink;
+} */
+
+
+/* section{
+    margin-top:  100px;
+}
+div{
+    width :200px;
+    ;height: 50px;
+    text-align: center;
+    background-color: #7aa874;
+    border: 2px solid black;
+    margin: 10px;
+
+}
+
+div:nth-of-type(2n){
+    background-color: #f7db6a;
+
+}
+div:nth-of-type(3n){
+    background-color: ebb02d;
+
+}
+/* Transformation */
+/* #one{
+    transform:rotate(45deg);
+}
+
+#Two{
+    transform:scale(0.5)
+}
+
+#Three{
+    transform:translate(500px,50px);
+}
+
+#four {
+   transform: skew(30deg);
+}
+
+#five{
+    transform: translate(50px,50px)  skew(30deg);
+
+} */ 
+
+/* box-shadow */
+/* div{
+    width:200px;
+    height: 50px;
+    text-align: center;
+    background-color: #7aa874;
+    margin: 10px auto;
+    box-shadow: 2px 2px 8px yellow;
+} */
+
+/* background image  */
+div{
+    width: 400px;
+    height: 200px;
+    background-color: #7aa874;
+    margin: 10px auto;
+    background-image: url("background-pic..avif");
+    background-size: cover;
+    color: red;
+}
+
+
