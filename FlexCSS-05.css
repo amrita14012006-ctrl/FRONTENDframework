@@ -1,0 +1,37 @@
+#container {
+    height: 600px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    /* justify-content: flex-end; */
+    flex-wrap:nowrap;
+    /* align-items: flex-start; */
+    /* align-items: flex-end; */
+    /* align-items: baseline; *//
+    
+
+
+}
+
+h3{
+    text-align: center;
+}
+
+/* #blue {
+    flex-grow: 1;
+} */
+
+#container div {
+    /* height: 100px; */
+    height: 50px;
+    /* width: 300px;
+    flex-grow */
+    width: 50px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
