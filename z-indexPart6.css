@@ -1,0 +1,19 @@
+.box {
+    height: 50px;
+    width: 50px;
+    border: 2px soid rgb(239, 16, 16);
+    background-color: green;
+}
+
+.one {
+    background-color:yellow;
+    position: relative;
+    z-index: -2;
+}
+
+.two {
+    background-color: darkkhaki;
+    position: relative;
+    bottom: 10px;
+    z-index: 1;
+}
